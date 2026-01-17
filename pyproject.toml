@@ -1,0 +1,15 @@
+[project]
+name = "btwb-pull"
+version = "0.1.0"
+description = "Beyond the whiteboard workout data parser and transformer"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
